@@ -18,7 +18,7 @@ createPlatform(1200, 100, 300, 10 )
 
 
     // TODO 3 - Create Collectables
-createCollectable ("diamond")
+createCollectable ("diamond");
 createCollectable ("grace", 1350, 50);
 createCollectable ("database", 100, 170, 0.5, 0.7);
 
@@ -26,9 +26,9 @@ createCollectable ("database", 100, 170, 0.5, 0.7);
 
     
     // TODO 4 - Create Cannons
-createCannon("top", 100, 800)
+createCannon("top", 100, 800);
 createCannon("right", 300, 800);
-createCannon("right", 700,800 )
+createCannon("right", 700,800);
 }
 
     
@@ -36,7 +36,7 @@ createCannon("right", 700,800 )
     //////////////////////////////////
     // ONLY CHANGE ABOVE THIS POINT //
     //////////////////////////////////
-  }
+  
 
   registerSetup(setup);
 });
